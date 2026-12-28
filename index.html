@@ -1,6 +1,15 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
   <head>
+    <script>
+      try {
+        var t = localStorage.getItem("curlybraces-theme");
+        if (t === "light") document.documentElement.classList.remove("dark");
+        else document.documentElement.classList.add("dark");
+      } catch (e) {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CurlyBraces.ai - AI Automation that adapts and elevates your business</title>
@@ -11,8 +20,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="./assets/index-D5JMlA3X.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CtNh7rB7.css">
+    <script type="module" crossorigin src="/assets/index-zZpEz7Ko.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Dc82kWEU.css">
   </head>
   <body>
     <div id="root"></div>
